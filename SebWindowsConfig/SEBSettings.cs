@@ -593,7 +593,7 @@ namespace SebWindowsConfig
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyOriginatorVersion, "SEB_Win_2.1.1");
 
 			// Default settings for group "General"
-			SEBSettings.settingsDefault.Add(SEBSettings.KeyStartURL, "https://safeexambrowser.org/start");
+			SEBSettings.settingsDefault.Add(SEBSettings.KeyStartURL, "http://localhost:8082");
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyStartResource, "");
 			SEBSettings.settingsDefault.Add(SEBSettings.KeySebServerURL, "");
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyHashedAdminPassword, "");
@@ -617,7 +617,7 @@ namespace SebWindowsConfig
 			SEBSettings.strArrayDefault[SEBSettings.ValCryptoIdentity] = "";
 
 			// Default settings for group "User Interface"
-			SEBSettings.settingsDefault.Add(SEBSettings.KeyBrowserViewMode, 0);
+			SEBSettings.settingsDefault.Add(SEBSettings.KeyBrowserViewMode, 1);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyBrowserWindowAllowAddressBar, false);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyNewBrowserWindowAllowAddressBar, false);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyMainBrowserWindowWidth, "100%");

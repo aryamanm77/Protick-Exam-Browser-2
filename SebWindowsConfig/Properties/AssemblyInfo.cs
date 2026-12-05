@@ -4,10 +4,10 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("SEB Configuration Tool")]
+[assembly: AssemblyTitle("Protick Configuration Tool")]
 [assembly: AssemblyDescription("Protick Exam Browser")]
 [assembly: AssemblyCompany("Protick")]
-[assembly: AssemblyProduct("SEB Configuration Tool")]
+[assembly: AssemblyProduct("Protick Configuration Tool")]
 [assembly: AssemblyCopyright("Copyright © 2026 Protick")]
 
 // Setting ComVisible to false makes the types in this assembly not visible 

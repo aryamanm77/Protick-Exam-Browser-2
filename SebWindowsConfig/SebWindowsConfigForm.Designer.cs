@@ -5810,7 +5810,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowQuit.Name = "checkBoxAllowQuit";
 			this.checkBoxAllowQuit.Size = new System.Drawing.Size(130, 17);
 			this.checkBoxAllowQuit.TabIndex = 6;
-			this.checkBoxAllowQuit.Text = "Allow user to quit SEB";
+			this.checkBoxAllowQuit.Text = "Allow user to quit Protick Exam Browser";
 			this.toolTip1.SetToolTip(this.checkBoxAllowQuit, "Users can quit SEB with Control-Q, window close or quit button. Otherwise use a q" +
         "uit link in your exam system or shutdown/restart the computer.");
 			this.checkBoxAllowQuit.UseVisualStyleBackColor = true;
