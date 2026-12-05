@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
-        Questa applicazione è soggetta ai termini della Mozilla Public License, versione 2.0. Safe Exam Browser utilizza i seguenti framework e librerie di terze parti:
+        Questa applicazione è soggetta ai termini della Mozilla Public License, versione 2.0. Protick Exam Browser utilizza i seguenti framework e librerie di terze parti:
     </Entry>
     <Entry key="AboutWindow_Title">
         Versione &amp; Informazioni sulla licenza
@@ -145,7 +145,7 @@
         Le applicazioni nella lista nera elencate di seguito sono state avviate e non è stato possibile terminare automaticamente! Per sbloccare SEB, seleziona una delle opzioni disponibili e inserisci la password di sblocco corretta.
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
-        Chiudi Safe Exam Browser. ATTENZIONE: non ci sarà la possibilità di salvare dati o eseguire ulteriori azioni, lo spegnimento verrà avviato immediatamente!
+        Chiudi Protick Exam Browser. ATTENZIONE: non ci sarà la possibilità di salvare dati o eseguire ulteriori azioni, lo spegnimento verrà avviato immediatamente!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationContinueOption">
         Consenti temporaneamente la configurazione del display. Questo vale solo per la sessione attualmente in esecuzione!
@@ -157,7 +157,7 @@
         È stata rilevata una configurazione di visualizzazione vietata. Per sbloccare SEB, seleziona una delle opzioni disponibili e inserisci la password di sblocco corretta.
     </Entry>
     <Entry key="LockScreen_IntegrityMessage">
-        Stai usando una versione SEB non ufficiale! Assicurati di utilizzare un Safe Exam Browser ufficiale. Per sbloccare SEB, inserisci la password di sblocco corretta.
+        Stai usando una versione SEB non ufficiale! Assicurati di utilizzare un Protick Exam Browser ufficiale. Per sbloccare SEB, inserisci la password di sblocco corretta.
     </Entry>
     <Entry key="LockScreen_Title">
         SEB BLOCCATO
@@ -166,13 +166,13 @@
         Sbloccare
     </Entry>
     <Entry key="LockScreen_UserSessionContinueOption">
-        Sbloccare Safe Exam Browser.
+        Sbloccare Protick Exam Browser.
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
         L'utente attivo è cambiato o il computer è stato bloccato! Per sbloccare SEB, seleziona una delle opzioni disponibili e inserisci la password di sblocco corretta.
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
-        Chiudi Safe Exam Browser. ATTENZIONE: non ci sarà la possibilità di salvare dati o eseguire ulteriori azioni, lo spegnimento verrà avviato immediatamente!
+        Chiudi Protick Exam Browser. ATTENZIONE: non ci sarà la possibilità di salvare dati o eseguire ulteriori azioni, lo spegnimento verrà avviato immediatamente!
     </Entry>
     <Entry key="LogWindow_AlwaysOnTop">
         Sempre in cima
