@@ -5,19 +5,16 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:SafeExamBrowser.UserInterface.Mobile"
         mc:Ignorable="d"
-        Title="SplashScreen" Background="#11151B" FontSize="16" Height="340" Width="550" WindowStyle="None" WindowStartupLocation="CenterScreen"
+        Title="SplashScreen" Background="#11151B" FontSize="16" WindowState="Maximized" WindowStyle="None" WindowStartupLocation="CenterScreen"
         Cursor="Wait" Icon="../Images/SafeExamBrowser.ico" ResizeMode="NoResize" Topmost="True">
-    <Border BorderBrush="#3B82F6" BorderThickness="1">
-        <Grid>
-            <Grid.RowDefinitions>
-                <RowDefinition Height="*" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="36" />
-            </Grid.RowDefinitions>
-            <Image Grid.Row="0" Source="pack://application:,,,/SafeExamBrowser.UserInterface.Mobile;component/Images/SplashScreen.png" Stretch="Uniform" Margin="10,10,10,0" />
-            <TextBlock x:Name="InfoTextBlock" Grid.Row="1" Foreground="#94A3B8" FontSize="12" Margin="12,4,12,8" HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" />
-            <ProgressBar x:Name="ProgressBar" Grid.Row="2" Minimum="0" Maximum="{Binding Path=MaxProgress}" Value="{Binding Path=CurrentProgress}" IsIndeterminate="{Binding Path=IsIndeterminate}" Background="#1E293B" Foreground="#3B82F6" BorderThickness="0" />
-            <TextBlock x:Name="StatusTextBlock" Grid.Row="2" Text="{Binding Path=Status}" Foreground="White" FontSize="13" HorizontalAlignment="Center" VerticalAlignment="Center" />
-        </Grid>
-    </Border>
+    <Grid Background="#11151B">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="520">
+            <Image Source="pack://application:,,,/SafeExamBrowser.UserInterface.Mobile;component/Images/SplashScreen.png" MaxWidth="500" Stretch="Uniform" Margin="0,0,0,10" />
+            <TextBlock x:Name="InfoTextBlock" Foreground="#94A3B8" FontSize="12" Margin="12,0,12,16" HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" />
+            <Grid Height="34" Width="420" HorizontalAlignment="Center">
+                <ProgressBar x:Name="ProgressBar" Minimum="0" Maximum="{Binding Path=MaxProgress}" Value="{Binding Path=CurrentProgress}" IsIndeterminate="{Binding Path=IsIndeterminate}" Background="#1E293B" Foreground="#3B82F6" BorderThickness="0" />
+                <TextBlock x:Name="StatusTextBlock" Text="{Binding Path=Status}" Foreground="White" FontSize="13" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Grid>
+        </StackPanel>
+    </Grid>
 </Window>

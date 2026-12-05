@@ -44,7 +44,6 @@ namespace SafeExamBrowser.UserInterface.Desktop.Windows
 		private WindowClosedEventHandler closed;
 		private WindowClosingEventHandler closing;
 		private bool browserControlGetsFocusFromTaskbar = false;
-		private bool hasCompletedInitialLoad = false;
 		private IInputElement tabKeyDownFocusElement = null;
 
 		private WindowSettings WindowSettings
@@ -90,32 +89,6 @@ namespace SafeExamBrowser.UserInterface.Desktop.Windows
 
 			InitializeComponent();
 			InitializeBrowserWindow(browserControl);
-			StartLoadingOverlayTimeout();
-		}
-
-		private void StartLoadingOverlayTimeout()
-		{
-			var timer = new System.Windows.Threading.DispatcherTimer
-			{
-				Interval = TimeSpan.FromSeconds(1)
-			};
-
-			timer.Tick += (s, e) =>
-			{
-				timer.Stop();
-				RevealBrowser();
-			};
-			timer.Start();
-		}
-
-		private void RevealBrowser()
-		{
-			if (!hasCompletedInitialLoad)
-			{
-				hasCompletedInitialLoad = true;
-				LoadingOverlay.Visibility = Visibility.Collapsed;
-				BrowserControlHost.Visibility = Visibility.Visible;
-			}
 		}
 
 		public void BringToForeground()
@@ -208,15 +181,7 @@ namespace SafeExamBrowser.UserInterface.Desktop.Windows
 
 		public void UpdateLoadingState(bool isLoading)
 		{
-			Dispatcher.Invoke(() =>
-			{
-				ProgressBar.Visibility = isLoading ? Visibility.Visible : Visibility.Hidden;
-
-				if (!isLoading)
-				{
-					RevealBrowser();
-				}
-			});
+			Dispatcher.Invoke(() => ProgressBar.Visibility = isLoading ? Visibility.Visible : Visibility.Hidden);
 		}
 
 		public void UpdateProgress(double value)

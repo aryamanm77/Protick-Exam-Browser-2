@@ -101,14 +101,7 @@
                 <ProgressBar Grid.Row="1" x:Name="ProgressBar" Background="Transparent" BorderThickness="0" Foreground="DodgerBlue" Height="2" Margin="0,0,0,-1" />
             </Grid>
         </Border>
-        <WindowsFormsHost Grid.Row="1" x:Name="BrowserControlHost" Visibility="Hidden" />
-        <Grid Grid.Row="1" x:Name="LoadingOverlay" Background="#11151B" Visibility="Visible">
-            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-                <Image Source="pack://application:,,,/SafeExamBrowser.UserInterface.Desktop;component/Images/SplashScreen.png" MaxWidth="420" Stretch="Uniform" Margin="0,0,0,16" />
-                <ProgressBar IsIndeterminate="True" Width="320" Height="6" Background="#1E293B" Foreground="#3B82F6" BorderThickness="0" Margin="0,0,0,10" />
-                <TextBlock Text="Loading exam environment..." Foreground="#94A3B8" FontSize="13" HorizontalAlignment="Center" />
-            </StackPanel>
-        </Grid>
+        <WindowsFormsHost Grid.Row="1" x:Name="BrowserControlHost" />
         <Border x:Name="Findbar" Grid.Row="2" BorderBrush="LightGray" BorderThickness="0,1,0,0" Margin="5,0" Visibility="Collapsed">
             <Grid>
                 <Grid.ColumnDefinitions>
