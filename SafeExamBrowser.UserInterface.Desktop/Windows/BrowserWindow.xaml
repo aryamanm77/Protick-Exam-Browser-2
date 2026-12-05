@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:fa="http://schemas.fontawesome.io/icons/"
         xmlns:local="clr-namespace:SafeExamBrowser.UserInterface.Desktop.Controls"
-        mc:Ignorable="d" Background="#FFF0F0F0" Height="500" Width="750" MinHeight="250" MinWidth="250" Icon="../Images/SafeExamBrowser.ico">
+        mc:Ignorable="d" Background="#11151B" Height="500" Width="750" MinHeight="250" MinWidth="250" Icon="../Images/SafeExamBrowser.ico">
     <Window.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
@@ -101,7 +101,14 @@
                 <ProgressBar Grid.Row="1" x:Name="ProgressBar" Background="Transparent" BorderThickness="0" Foreground="DodgerBlue" Height="2" Margin="0,0,0,-1" />
             </Grid>
         </Border>
-        <WindowsFormsHost Grid.Row="1" x:Name="BrowserControlHost" />
+        <WindowsFormsHost Grid.Row="1" x:Name="BrowserControlHost" Visibility="Hidden" />
+        <Grid Grid.Row="1" x:Name="LoadingOverlay" Background="#11151B" Visibility="Visible">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Image Source="pack://application:,,,/SafeExamBrowser.UserInterface.Desktop;component/Images/SplashScreen.png" MaxWidth="420" Stretch="Uniform" Margin="0,0,0,16" />
+                <ProgressBar IsIndeterminate="True" Width="320" Height="6" Background="#1E293B" Foreground="#3B82F6" BorderThickness="0" Margin="0,0,0,10" />
+                <TextBlock Text="Loading exam environment..." Foreground="#94A3B8" FontSize="13" HorizontalAlignment="Center" />
+            </StackPanel>
+        </Grid>
         <Border x:Name="Findbar" Grid.Row="2" BorderBrush="LightGray" BorderThickness="0,1,0,0" Margin="5,0" Visibility="Collapsed">
             <Grid>
                 <Grid.ColumnDefinitions>

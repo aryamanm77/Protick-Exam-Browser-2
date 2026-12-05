@@ -325,6 +325,7 @@ namespace SafeExamBrowser.Browser
 			var cefSettings = new CefSettings();
 
 			cefSettings.AcceptLanguageList = CultureInfo.CurrentUICulture.Name;
+			cefSettings.BackgroundColor = Cef.ColorSetARGB(255, 17, 21, 27);
 			cefSettings.CachePath = appConfig.BrowserCachePath;
 			cefSettings.CefCommandLineArgs.Add("touch-events", "enabled");
 			cefSettings.LogFile = appConfig.BrowserLogFilePath;
