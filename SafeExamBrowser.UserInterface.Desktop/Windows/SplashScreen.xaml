@@ -5,24 +5,19 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:SafeExamBrowser.UserInterface.Desktop"
         mc:Ignorable="d"
-        Title="SplashScreen" Background="White" Height="200" Width="350" WindowStyle="None" WindowStartupLocation="CenterScreen"
+        Title="SplashScreen" Background="#11151B" Height="270" Width="440" WindowStyle="None" WindowStartupLocation="CenterScreen"
         Cursor="Wait" Icon="../Images/SafeExamBrowser.ico" ResizeMode="NoResize" Topmost="True">
-    <Border BorderBrush="DodgerBlue" BorderThickness="1">
+    <Border BorderBrush="#3B82F6" BorderThickness="1">
         <Grid>
             <Grid.RowDefinitions>
                 <RowDefinition Height="*" />
-                <RowDefinition Height="25" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="24" />
             </Grid.RowDefinitions>
-            <Grid Grid.Row="0">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*" />
-                    <ColumnDefinition Width="155" />
-                </Grid.ColumnDefinitions>
-                <Image Grid.Column="0" Grid.ColumnSpan="2" Source="pack://application:,,,/SafeExamBrowser.UserInterface.Desktop;component/Images/SplashScreen.png" />
-                <TextBlock x:Name="InfoTextBlock" Grid.Column="1" Foreground="Gray" Margin="10,75,10,10" TextWrapping="Wrap" />
-            </Grid>
-            <ProgressBar x:Name="ProgressBar" Grid.Row="1" Minimum="0" Maximum="{Binding Path=MaxProgress}" Value="{Binding Path=CurrentProgress}" IsIndeterminate="{Binding Path=IsIndeterminate}" BorderThickness="0" />
-            <TextBlock x:Name="StatusTextBlock" Grid.Row="1" Text="{Binding Path=Status}" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            <Image Grid.Row="0" Source="pack://application:,,,/SafeExamBrowser.UserInterface.Desktop;component/Images/SplashScreen.png" Stretch="Uniform" Margin="8,8,8,0" />
+            <TextBlock x:Name="InfoTextBlock" Grid.Row="1" Foreground="#94A3B8" FontSize="10" Margin="10,2,10,6" HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" />
+            <ProgressBar x:Name="ProgressBar" Grid.Row="2" Minimum="0" Maximum="{Binding Path=MaxProgress}" Value="{Binding Path=CurrentProgress}" IsIndeterminate="{Binding Path=IsIndeterminate}" Background="#1E293B" Foreground="#3B82F6" BorderThickness="0" />
+            <TextBlock x:Name="StatusTextBlock" Grid.Row="2" Text="{Binding Path=Status}" Foreground="White" FontSize="11" HorizontalAlignment="Center" VerticalAlignment="Center" />
         </Grid>
     </Border>
 </Window>
