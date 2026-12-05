@@ -6,6 +6,12 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/.
  */
 
+using System;
+using System.Runtime.InteropServices;
+using System.Threading;
+using System.Windows;
+using System.Windows.Media;
+using System.Windows.Threading;
 using SafeExamBrowser.Core.Contracts.OperationModel;
 using SafeExamBrowser.Core.Contracts.OperationModel.Events;
 using SafeExamBrowser.I18n.Contracts;
@@ -17,8 +23,13 @@ namespace SafeExamBrowser.Runtime.Operations
 {
 	internal class KioskModeOperation : SessionOperation
 	{
+		[DllImport("user32.dll", SetLastError = true)]
+		private static extern bool SetThreadDesktop(IntPtr hDesktop);
+
 		private IDesktop newDesktop;
 		private IDesktop originalDesktop;
+		private Window backdropWindow;
+		private Dispatcher backdropDispatcher;
 		private IDesktopFactory desktopFactory;
 		private IDesktopMonitor desktopMonitor;
 		private IExplorerShell explorerShell;
@@ -129,6 +140,7 @@ namespace SafeExamBrowser.Runtime.Operations
 			newDesktop = desktopFactory.CreateNew(nameof(SafeExamBrowser));
 			logger.Info($"Created new desktop {newDesktop}.");
 
+			StartDarkBackdrop(newDesktop.Handle);
 			newDesktop.Activate();
 			processFactory.StartupDesktop = newDesktop;
 			logger.Info("Successfully activated new desktop.");
@@ -136,9 +148,65 @@ namespace SafeExamBrowser.Runtime.Operations
 			desktopMonitor.Start(newDesktop);
 		}
 
+		private void StartDarkBackdrop(IntPtr desktopHandle)
+		{
+			var ready = new ManualResetEventSlim(false);
+			var thread = new Thread(() =>
+			{
+				try
+				{
+					SetThreadDesktop(desktopHandle);
+					backdropDispatcher = Dispatcher.CurrentDispatcher;
+					backdropWindow = new Window
+					{
+						WindowStyle = WindowStyle.None,
+						WindowState = WindowState.Maximized,
+						ResizeMode = ResizeMode.NoResize,
+						ShowInTaskbar = false,
+						Topmost = false,
+						Background = new SolidColorBrush(Color.FromRgb(17, 21, 27))
+					};
+					backdropWindow.Show();
+					ready.Set();
+					Dispatcher.Run();
+				}
+				catch (Exception e)
+				{
+					logger.Warn($"Failed to initialize dark kiosk backdrop: {e.Message}");
+					ready.Set();
+				}
+			});
+
+			thread.SetApartmentState(ApartmentState.STA);
+			thread.IsBackground = true;
+			thread.Start();
+			ready.Wait(1000);
+		}
+
+		private void StopDarkBackdrop()
+		{
+			try
+			{
+				backdropDispatcher?.BeginInvoke(new Action(() =>
+				{
+					backdropWindow?.Close();
+					backdropDispatcher?.InvokeShutdown();
+				}));
+			}
+			catch
+			{
+			}
+			finally
+			{
+				backdropWindow = null;
+				backdropDispatcher = null;
+			}
+		}
+
 		private void CloseNewDesktop()
 		{
 			desktopMonitor.Stop();
+			StopDarkBackdrop();
 
 			if (originalDesktop != null)
 			{
