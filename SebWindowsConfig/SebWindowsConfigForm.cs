@@ -179,7 +179,7 @@ namespace SebWindowsConfig
 
 			statusStrip.Dock = DockStyle.Bottom;
 			statusStrip.SizingGrip = false;
-			statusStrip.Items.Add($"SEB Information: Version {programVersion}, Build {programBuild}");
+			statusStrip.Items.Add($"Protick Information: Version {programVersion}, Build {programBuild}");
 
 			Controls.Add(statusStrip);
 
@@ -266,7 +266,7 @@ namespace SebWindowsConfig
 			//		var messageBoxResult = MessageBox.Show(
 			//			this,
 			//			"Settings contain at least one of the default prohibited processes (mostly web browsers), " +
-			//			"which should not run when SEB is used with the Disable Explorer Shell kiosk mode. " +
+			//			"which should not run when Protick is used with the Disable Explorer Shell kiosk mode. " +
 			//			"As your settings are not using Disable Explorer Shell, " +
 			//			"do you want to remove those default prohibited processes from the configuration?",
 			//			"Default Prohibited Processes Found",
@@ -1363,7 +1363,7 @@ namespace SebWindowsConfig
 			String fileName = sebClientSettingsAppDataBuilder.ToString();
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Protick 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			/// Generate Browser Exam Key and its salt, in case settings or the settings password changed
@@ -1505,7 +1505,7 @@ namespace SebWindowsConfig
 			}
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Protick 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			UpdateAllWidgetsOfProgram();
@@ -1549,7 +1549,7 @@ namespace SebWindowsConfig
 				SEBSettings.AddDefaultProhibitedProcesses();
 				currentPathSebConfigFile = SEBUIStrings.settingsTitleDefaultSettings;
 				// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-				// which are necessary for compatibility to SEB 2.1.x
+				// which are necessary for compatibility to Protick 2.1.x
 				urlFilter.UpdateFilterRules();
 				UpdateAllWidgetsOfProgram();
 			}
@@ -4500,7 +4500,7 @@ namespace SebWindowsConfig
 		{
 			if (!string.IsNullOrEmpty((string) resource[SEBSettings.KeyAdditionalResourcesResourceData]))
 			{
-				//check if SEB is the launcher
+				//check if Protick is the launcher
 				//if (
 				//    (string)((DictObj)((ListObj)SEBSettings.settingsCurrent[SEBSettings.KeyPermittedProcesses])[
 				//        (int)resource[SEBSettings.KeyAdditionalResourcesResourceDataLauncher]])[SEBSettings.KeyTitle] ==

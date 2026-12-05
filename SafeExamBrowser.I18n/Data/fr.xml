@@ -91,13 +91,13 @@
         Annuler
     </Entry>
     <Entry key="ExamSelectionDialog_Message">
-        Veuillez sélectionner l'un des examens disponibles sur le serveur SEB:
+        Veuillez sélectionner l'un des examens disponibles sur le serveur Protick:
     </Entry>
     <Entry key="ExamSelectionDialog_Select">
         Selection
     </Entry>
     <Entry key="ExamSelectionDialog_Title">
-        Examens SEB-Server
+        Examens Protick-Server
     </Entry>
     <Entry key="FileSystemDialog_Cancel">
         Annuler
@@ -142,7 +142,7 @@
         Autoriser temporairement les applications figurant sur la liste noire. Cela ne s'applique qu'aux instances et à la session en cours!
     </Entry>
     <Entry key="LockScreen_ApplicationsMessage">
-        Les applications sur liste noire énumérées ci-dessous ont été lancées et n’ont pas pu être automatiquement supprimées! Afin de débloquer SEB, veuillez sélectionner l'une des options disponibles et entrer le mot de passe de déblocage.
+        Les applications sur liste noire énumérées ci-dessous ont été lancées et n’ont pas pu être automatiquement supprimées! Afin de débloquer Protick, veuillez sélectionner l'une des options disponibles et entrer le mot de passe de déblocage.
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
         Terminer Protick Exam Browser. AVERTISSEMENT: Il n'y aura pas de possibilité de sauvegarder les données ou d'effectuer d'autres actions, l'arrêt sera déclenché immédiatement!
@@ -154,13 +154,13 @@
         Terminez le navigateur Safe Exam. AVERTISSEMENT: Il n'y aura aucune possibilité de sauvegarder des données ou d'effectuer d'autres actions, l'arrêt sera déclenché immédiatement!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        Une configuration d'affichage interdite a été détectée. Pour déverrouiller SEB, veuillez sélectionner l'une des options disponibles et saisir le mot de passe de déverrouillage correct.
+        Une configuration d'affichage interdite a été détectée. Pour déverrouiller Protick, veuillez sélectionner l'une des options disponibles et saisir le mot de passe de déverrouillage correct.
     </Entry>
     <Entry key="LockScreen_IntegrityMessage">
-        Vous utilisez une version non officielle de SEB! Assurez-vous d'utiliser un Protick Exam Browser officiel. Afin de déverrouiller SEB, veuillez entrer le mot de passe de déverrouillage correct.
+        Vous utilisez une version non officielle de Protick! Assurez-vous d'utiliser un Protick Exam Browser officiel. Afin de déverrouiller Protick, veuillez entrer le mot de passe de déverrouillage correct.
     </Entry>
     <Entry key="LockScreen_Title">
-        SEB VEROUILLE
+        Protick VEROUILLE
     </Entry>
     <Entry key="LockScreen_UnlockButton">
         Dévérouiller
@@ -169,7 +169,7 @@
         Dévérouiller Protick Exam Browser.
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
-        L'utilisateur actif a changé ou l'ordinateur a été verrouillé! Afin de déverrouiller SEB, veuillez sélectionner une des options disponibles et entrer le mot de passe de déverrouillage.
+        L'utilisateur actif a changé ou l'ordinateur a été verrouillé! Afin de déverrouiller Protick, veuillez sélectionner une des options disponibles et entrer le mot de passe de déverrouillage.
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
         Terminer Protick Exam Browser. AVERTISSEMENT: Il n'y aura pas de possibilité de sauvegarder les données ou d'effectuer d'autres actions, l'arrêt sera déclenché immédiatement!
@@ -193,7 +193,7 @@
         AVERTISSEMENT : les données des applications non sauvegardées peuvent être perdues!
     </Entry>
     <Entry key="MessageBox_ApplicationError">
-        Une erreur irrémédiable s'est produite! Veuillez consulter les fichiers journaux pour plus d'informations. SEB va maintenant fermer...
+        Une erreur irrémédiable s'est produite! Veuillez consulter les fichiers journaux pour plus d'informations. Protick va maintenant fermer...
     </Entry>
     <Entry key="MessageBox_ApplicationErrorTitle">
         Erreur de l’application
@@ -229,7 +229,7 @@
         Page bloquée
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmation">
-        L'application du navigateur a détecté une URL de fin! Vous souhaitez mettre fin à SEB maintenant?
+        L'application du navigateur a détecté une URL de fin! Vous souhaitez mettre fin à Protick maintenant?
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmationTitle">
         URL de fin détectée
@@ -238,13 +238,13 @@
         Annuler
     </Entry>
     <Entry key="MessageBox_ClientConfigurationError">
-        La configuration du client local a échoué! Veuillez consulter les fichiers journaux pour plus d'informations. SEB va maintenant se fermer....
+        La configuration du client local a échoué! Veuillez consulter les fichiers journaux pour plus d'informations. Protick va maintenant se fermer....
     </Entry>
     <Entry key="MessageBox_ClientConfigurationErrorTitle">
         Erreur de configuration
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestion">
-        La configuration du client a été enregistrée et sera utilisée lors du prochain démarrage de SEB. Vous voulez quitter maintenant?
+        La configuration du client a été enregistrée et sera utilisée lors du prochain démarrage de Protick. Vous voulez quitter maintenant?
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestionTitle">
         Configuration réussie
@@ -256,7 +256,7 @@
         Erreur de téléchargement
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        La configuration d'affichage active n'est pas autorisée. %%_ALLOWED_COUNT_%% affichages %%_TYPE_%% sont autorisés, mais %%_INTERNAL_COUNT_%% affichages interne(s) et %%_EXTERNAL_COUNT_%% externe(s) ont été détecté(s). Veuillez consulter les fichiers journaux pour plus d'informations. SEB va maintenant s'arrêter...
+        La configuration d'affichage active n'est pas autorisée. %%_ALLOWED_COUNT_%% affichages %%_TYPE_%% sont autorisés, mais %%_INTERNAL_COUNT_%% affichages interne(s) et %%_EXTERNAL_COUNT_%% externe(s) ont été détecté(s). Veuillez consulter les fichiers journaux pour plus d'informations. Protick va maintenant s'arrêter...
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         Configuration d'affichage interdite
@@ -268,7 +268,7 @@
         interne(s) ou externe(s)
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        Le téléchargement de fichiers n'est pas autorisé dans les paramètres SEB actuels. Veuillez le signaler à votre fournisseur d'examen.
+        Le téléchargement de fichiers n'est pas autorisé dans les paramètres Protick actuels. Veuillez le signaler à votre fournisseur d'examen.
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         Téléchargement non autorisé!
@@ -286,19 +286,19 @@
         Mot de passe erroné
     </Entry>
     <Entry key="MessageBox_InvalidPasswordError">
-        Vous n'avez pas réussi à entrer le bon mot de passe en 5 tentatives. SEB va maintenant fermer...
+        Vous n'avez pas réussi à entrer le bon mot de passe en 5 tentatives. Protick va maintenant fermer...
     </Entry>
     <Entry key="MessageBox_InvalidPasswordErrorTitle">
         Mot de passe erroné
     </Entry>
     <Entry key="MessageBox_InvalidQuitPassword">
-        SEB ne peut être arrêté qu'en saisissant le mot de passe correct pour l'arrêt.
+        Protick ne peut être arrêté qu'en saisissant le mot de passe correct pour l'arrêt.
     </Entry>
     <Entry key="MessageBox_InvalidQuitPasswordTitle">
         Mot de passe d’arrêt erroné
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPassword">
-        SEB ne peut être déverrouillé qu'en entrant le mot de passe correct.
+        Protick ne peut être déverrouillé qu'en entrant le mot de passe correct.
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPasswordTitle">
         Mot de passe de déverrouillage erroné
@@ -316,13 +316,13 @@
         OK
     </Entry>
     <Entry key="MessageBox_ProctoringDisclaimer">
-        La session en cours sera surveillée à distance à l'aide d'un flux vidéo et audio en direct, qui est envoyé à un serveur configuré individuellement. Demandez à votre examinateur sa politique de confidentialité. SEB lui-même ne se connecte à aucun serveur de surveillance SEB centralisé, votre fournisseur d'examen décide du service / serveur de surveillance à utiliser.
+        La session en cours sera surveillée à distance à l'aide d'un flux vidéo et audio en direct, qui est envoyé à un serveur configuré individuellement. Demandez à votre examinateur sa politique de confidentialité. Protick lui-même ne se connecte à aucun serveur de surveillance Protick centralisé, votre fournisseur d'examen décide du service / serveur de surveillance à utiliser.
     </Entry>
     <Entry key="MessageBox_ProctoringDisclaimerTitle">
         Session avec surveillance à distance
     </Entry>
     <Entry key="MessageBox_Quit">
-        Voulez-vous quitter SEB?
+        Voulez-vous quitter Protick?
     </Entry>
     <Entry key="MessageBox_QuitTitle">
         Quitter ?
@@ -334,7 +334,7 @@
         Erreur de sortie
     </Entry>
     <Entry key="MessageBox_ReconfigurationDenied">
-        Vous n'êtes pas autorisé à reconfigurer SEB.
+        Vous n'êtes pas autorisé à reconfigurer Protick.
     </Entry>
     <Entry key="MessageBox_ReconfigurationDeniedTitle">
         Reconfiguration refusée
@@ -352,31 +352,31 @@
         Recharger ?
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        Le système semble s'exécuter dans une session à distance. La configuration sélectionnée ne permet pas l'exécution de SEB dans une session à distance.
+        Le système semble s'exécuter dans une session à distance. La configuration sélectionnée ne permet pas l'exécution de Protick dans une session à distance.
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         Session distante détectée
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarning">
-        Une session SEB Server est déjà en cours d'exécution. Il n'est pas permis de reconfigurer pour une autre session SEB Server.
+        Une session Protick Server est déjà en cours d'exécution. Il n'est pas permis de reconfigurer pour une autre session Protick Server.
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarningTitle">
         Reconfiguration non autorisée
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableError">
-        Le service SEB n'a pas été initialisé! Le service SEB va maintenant se terminer puisque le service obligatoire.
+        Le service Protick n'a pas été initialisé! Le service Protick va maintenant se terminer puisque le service obligatoire.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableErrorTitle">
         Service indisponible
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarning">
-        Le service SEB n'a pas été initialisé. SEB poursuivra l'initialisation puisque le service est configuré pour être optionnel.
+        Le service Protick n'a pas été initialisé. Protick poursuivra l'initialisation puisque le service est configuré pour être optionnel.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarningTitle">
         Service indisponible
     </Entry>
     <Entry key="MessageBox_SessionStartError">
-        Le SEB n'a pas réussi à démarrer une nouvelle session! Veuillez consulter les fichiers journaux pour plus d'informations.
+        Le Protick n'a pas réussi à démarrer une nouvelle session! Veuillez consulter les fichiers journaux pour plus d'informations.
     </Entry>
     <Entry key="MessageBox_SessionStartErrorTitle">
         Erreur de démarrage de session
@@ -400,13 +400,13 @@
         Erreur de configuration
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        Le téléchargement de fichiers n'est pas autorisé dans les paramètres SEB actuels. Veuillez le signaler à votre fournisseur d'examen.
+        Le téléchargement de fichiers n'est pas autorisé dans les paramètres Protick actuels. Veuillez le signaler à votre fournisseur d'examen.
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         Téléchargement non autorisé!
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowed">
-        Cet ordinateur semble être une machine virtuelle. La configuration sélectionnée ne permet pas à SEB de fonctionner dans une machine virtuelle.
+        Cet ordinateur semble être une machine virtuelle. La configuration sélectionnée ne permet pas à Protick de fonctionner dans une machine virtuelle.
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowedTitle">
         Machine virtuelle détectée
@@ -415,7 +415,7 @@
         Oui
     </Entry>
     <Entry key="Notification_AboutTooltip">
-        Informations à propos de SEB
+        Informations à propos de Protick
     </Entry>
     <Entry key="Notification_LogTooltip">
         Journal d’application
@@ -448,7 +448,7 @@
         Finalisation des applications
     </Entry>
     <Entry key="OperationStatus_FinalizeServer">
-        Finalisation du serveur SEB
+        Finalisation du serveur Protick
     </Entry>
     <Entry key="OperationStatus_FinalizeServiceSession">
         Finalisation des services de la session
@@ -475,7 +475,7 @@
         Initialisation de la connexion d'exécution
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        Initialisation du serveur SEB
+        Initialisation du serveur Protick
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         Initialisation du service de session
@@ -583,7 +583,7 @@
         Mot de passe des paramètres requis
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequired">
-        Veuillez saisir le mot de passe pour quitter SEB:
+        Veuillez saisir le mot de passe pour quitter Protick:
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequiredTitle">
         Mot de passe de sortie requis
@@ -595,7 +595,7 @@
         Réglages Mot de passe requis
     </Entry>
     <Entry key="RuntimeWindow_ApplicationRunning">
-        SEB fonctionne.
+        Protick fonctionne.
     </Entry>
     <Entry key="ServerFailureDialog_Abort">
         Abandonner
@@ -604,13 +604,13 @@
         Fallback
     </Entry>
     <Entry key="ServerFailureDialog_Message">
-        Une erreur s'est produite lors de la tentative de communication avec le serveur SEB.
+        Une erreur s'est produite lors de la tentative de communication avec le serveur Protick.
     </Entry>
     <Entry key="ServerFailureDialog_Retry">
         Ressayer
     </Entry>
     <Entry key="ServerFailureDialog_Title">
-        Erreur du serveur SEB
+        Erreur du serveur Protick
     </Entry>
     <Entry key="Shell_QuitButton">
         Terminer la session

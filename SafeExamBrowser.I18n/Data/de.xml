@@ -91,13 +91,13 @@
         Abbrechen
     </Entry>
     <Entry key="ExamSelectionDialog_Message">
-        Bitte wählen Sie eine der verfügbaren SEB-Server-Prüfungen:
+        Bitte wählen Sie eine der verfügbaren Protick-Server-Prüfungen:
     </Entry>
     <Entry key="ExamSelectionDialog_Select">
         Auswählen
     </Entry>
     <Entry key="ExamSelectionDialog_Title">
-        SEB-Server-Prüfungen
+        Protick-Server-Prüfungen
     </Entry>
     <Entry key="FileSystemDialog_Cancel">
         Abbrechen
@@ -142,25 +142,25 @@
         Verbotene Applikationen temporär erlauben. Dies gilt nur für die momentan laufenden Instanzen der aktuellen Sitzung!
     </Entry>
     <Entry key="LockScreen_ApplicationsMessage">
-        Die unten aufgelisteten, verbotenen Applikationen wurden gestartet und konnten nicht automatisch beendet werden! Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um SEB zu entsperren.
+        Die unten aufgelisteten, verbotenen Applikationen wurden gestartet und konnten nicht automatisch beendet werden! Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um Protick zu entsperren.
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
-        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, SEB wird sofort beendet!
+        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, Protick wird sofort beendet!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationContinueOption">
         Bildschirm-Konfiguration temporär erlauben. Dies gilt nur für die momentan laufende Sitzung!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationTerminateOption">
-        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, SEB wird sofort beendet!
+        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, Protick wird sofort beendet!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        Eine verbotene Bildschirm-Konfiguration wurde detektiert. Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um SEB zu entsperren.
+        Eine verbotene Bildschirm-Konfiguration wurde detektiert. Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um Protick zu entsperren.
     </Entry>
     <Entry key="LockScreen_IntegrityMessage">
-        Sie verwenden eine inoffizielle SEB-Version! Bitte stellen Sie sicher, dass Sie einen offiziellen Protick Exam Browser verwenden. Geben Sie bitte das korrekte Passwort ein, um SEB zu entsperren.
+        Sie verwenden eine inoffizielle Protick-Version! Bitte stellen Sie sicher, dass Sie einen offiziellen Protick Exam Browser verwenden. Geben Sie bitte das korrekte Passwort ein, um Protick zu entsperren.
     </Entry>
     <Entry key="LockScreen_Title">
-        SEB GESPERRT
+        Protick GESPERRT
     </Entry>
     <Entry key="LockScreen_UnlockButton">
         Entsperren
@@ -169,10 +169,10 @@
         Protick Exam Browser entsperren.
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
-        Der aktive Benutzer hat sich geändert oder der Computer wurde gesperrt! Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um SEB zu entsperren.
+        Der aktive Benutzer hat sich geändert oder der Computer wurde gesperrt! Bitte wählen Sie eine der verfügbaren Optionen aus und geben Sie das korrekte Passwort ein, um Protick zu entsperren.
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
-        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, SEB wird sofort beendet!
+        Protick Exam Browser beenden. WARNUNG: Sie werden keine Möglichkeit haben, Daten zu speichern oder weitere Aktionen auszuführen, Protick wird sofort beendet!
     </Entry>
     <Entry key="LogWindow_AlwaysOnTop">
         Immer zuoberst
@@ -193,7 +193,7 @@
         WARNUNG: Ungespeicherte Applikationsdaten können möglicherweise verloren gehen!
     </Entry>
     <Entry key="MessageBox_ApplicationError">
-        Ein schwerwiegender Fehler ist aufgetreten! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. SEB wird sich nun beenden...
+        Ein schwerwiegender Fehler ist aufgetreten! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. Protick wird sich nun beenden...
     </Entry>
     <Entry key="MessageBox_ApplicationErrorTitle">
         Applikations-Fehler
@@ -229,7 +229,7 @@
         Seite blockiert
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmation">
-        Die Browser-Applikation hat eine Quit-URL erkannt! Möchten Sie SEB nun beenden?
+        Die Browser-Applikation hat eine Quit-URL erkannt! Möchten Sie Protick nun beenden?
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmationTitle">
         Quit-URL erkannt
@@ -238,13 +238,13 @@
         Abbrechen
     </Entry>
     <Entry key="MessageBox_ClientConfigurationError">
-        Die Einrichtung der lokalen Konfiguration ist gescheitert! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. SEB wird sich nun beenden...
+        Die Einrichtung der lokalen Konfiguration ist gescheitert! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. Protick wird sich nun beenden...
     </Entry>
     <Entry key="MessageBox_ClientConfigurationErrorTitle">
         Konfiguration gescheitert
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestion">
-        Die lokale Konfiguration wurde gespeichert und wird benutzt wenn Sie SEB das nächste Mal starten. Möchten Sie nun beenden?
+        Die lokale Konfiguration wurde gespeichert und wird benutzt wenn Sie Protick das nächste Mal starten. Möchten Sie nun beenden?
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestionTitle">
         Konfiguration erfolgreich
@@ -256,7 +256,7 @@
         Fehler beim Herunterladen
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        Die aktive Bildschirm-Konfiguration ist nicht erlaubt! Erlaubt sind %%_ALLOWED_COUNT_%% %%_TYPE_%% Bildschirm(e), erkannt wurden %%_INTERNAL_COUNT_%% interne(r) und %%_EXTERNAL_COUNT_%% externe(r) Bildschirm(e). Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. SEB wird sich nun beenden...
+        Die aktive Bildschirm-Konfiguration ist nicht erlaubt! Erlaubt sind %%_ALLOWED_COUNT_%% %%_TYPE_%% Bildschirm(e), erkannt wurden %%_INTERNAL_COUNT_%% interne(r) und %%_EXTERNAL_COUNT_%% externe(r) Bildschirm(e). Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen. Protick wird sich nun beenden...
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         Verbotene Bildschirm-Konfiguration
@@ -268,7 +268,7 @@
         interne(r) oder externe(r)
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        Das Herunterladen von Dateien ist in den aktuellen SEB-Einstellungen nicht erlaubt. Bitte melden Sie dies Ihrem Prüfungsanbieter.
+        Das Herunterladen von Dateien ist in den aktuellen Protick-Einstellungen nicht erlaubt. Bitte melden Sie dies Ihrem Prüfungsanbieter.
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         Herunterladen nicht erlaubt!
@@ -286,19 +286,19 @@
         Ungültiges Passwort
     </Entry>
     <Entry key="MessageBox_InvalidPasswordError">
-        Sie haben 5 mal das falsche Passwort eingegeben. SEB wird sich nun beenden...
+        Sie haben 5 mal das falsche Passwort eingegeben. Protick wird sich nun beenden...
     </Entry>
     <Entry key="MessageBox_InvalidPasswordErrorTitle">
         Ungültiges Passwort
     </Entry>
     <Entry key="MessageBox_InvalidQuitPassword">
-        SEB kann nur durch Eingabe des korrekten Passworts beendet werden.
+        Protick kann nur durch Eingabe des korrekten Passworts beendet werden.
     </Entry>
     <Entry key="MessageBox_InvalidQuitPasswordTitle">
         Ungültiges Quit-Passwort
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPassword">
-        SEB kann nur durch Eingabe des korrekten Passworts entsperrt werden.
+        Protick kann nur durch Eingabe des korrekten Passworts entsperrt werden.
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPasswordTitle">
         Ungültiges Entsperrungs-Passwort
@@ -316,13 +316,13 @@
         OK
     </Entry>
     <Entry key="MessageBox_ProctoringDisclaimer">
-        Die aktuelle Sitzung wird mithilfe eines Live-Video- und Audiostreams fernüberwacht, der an einen individuell konfigurierten Server gesendet wird. Fragen Sie Ihren Prüfer nach dessen Datenschutzbestimmungen. SEB selbst stellt keine Verbindung zu einem zentralen SEB-Überwachungsserver her. Ihr Prüfungsanbieter entscheidet, welcher Überwachungsdienst/-server verwendet werden soll.
+        Die aktuelle Sitzung wird mithilfe eines Live-Video- und Audiostreams fernüberwacht, der an einen individuell konfigurierten Server gesendet wird. Fragen Sie Ihren Prüfer nach dessen Datenschutzbestimmungen. Protick selbst stellt keine Verbindung zu einem zentralen Protick-Überwachungsserver her. Ihr Prüfungsanbieter entscheidet, welcher Überwachungsdienst/-server verwendet werden soll.
     </Entry>
     <Entry key="MessageBox_ProctoringDisclaimerTitle">
         Sitzung mit Fernüberwachung
     </Entry>
     <Entry key="MessageBox_Quit">
-        Möchten Sie SEB beenden?
+        Möchten Sie Protick beenden?
     </Entry>
     <Entry key="MessageBox_QuitTitle">
         Beenden?
@@ -334,7 +334,7 @@
         Fehler beim Beenden
     </Entry>
     <Entry key="MessageBox_ReconfigurationDenied">
-        Es ist Ihnen nicht erlaubt, SEB zu rekonfigurieren.
+        Es ist Ihnen nicht erlaubt, Protick zu rekonfigurieren.
     </Entry>
     <Entry key="MessageBox_ReconfigurationDeniedTitle">
         Rekonfiguration abgelehnt
@@ -352,31 +352,31 @@
         Neu laden?
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        Das System scheint in einer Remote-Sitzung zu laufen. Die ausgewählte Konfiguration erlaubt es nicht, SEB in einer Remote-Sitzung auszuführen.
+        Das System scheint in einer Remote-Sitzung zu laufen. Die ausgewählte Konfiguration erlaubt es nicht, Protick in einer Remote-Sitzung auszuführen.
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         Remote-Sitzung erkannt
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarning">
-        Es läuft bereits eine SEB-Server-Sitzung. Es ist nicht erlaubt, sich für eine andere SEB-Server-Sitzung neu zu konfigurieren.
+        Es läuft bereits eine Protick-Server-Sitzung. Es ist nicht erlaubt, sich für eine andere Protick-Server-Sitzung neu zu konfigurieren.
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarningTitle">
         Rekonfiguration nicht erlaubt
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableError">
-        Fehler beim Initialisieren des SEB-Service! SEB wird sich nun beenden da der Service als obligatorisch konfiguriert ist.
+        Fehler beim Initialisieren des Protick-Service! Protick wird sich nun beenden da der Service als obligatorisch konfiguriert ist.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableErrorTitle">
         Service nicht verfügbar
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarning">
-        Fehler beim Initialisieren des SEB-Service! SEB wird mit der Initialisierung fortfahren da der Service als optional konfiguriert ist.
+        Fehler beim Initialisieren des Protick-Service! Protick wird mit der Initialisierung fortfahren da der Service als optional konfiguriert ist.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarningTitle">
         Service nicht verfügbar
     </Entry>
     <Entry key="MessageBox_SessionStartError">
-        SEB konnte keine neue Sitzung starten! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen.
+        Protick konnte keine neue Sitzung starten! Bitte konsultieren Sie das Applikations-Protokoll für mehr Informationen.
     </Entry>
     <Entry key="MessageBox_SessionStartErrorTitle">
         Fehler beim Starten der Sitzung
@@ -400,13 +400,13 @@
         Konfigurations-Fehler
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        Das Hochladen von Dateien ist in den aktuellen SEB-Einstellungen nicht erlaubt. Bitte melden Sie dies Ihrem Prüfungsanbieter.
+        Das Hochladen von Dateien ist in den aktuellen Protick-Einstellungen nicht erlaubt. Bitte melden Sie dies Ihrem Prüfungsanbieter.
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         Hochladen nicht erlaubt!
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowed">
-        Dieser Computer scheint eine virtuelle Maschine zu sein. Die ausgewählte Konfiguration erlaubt es nicht, SEB in einer virtuellen Maschine auszuführen.
+        Dieser Computer scheint eine virtuelle Maschine zu sein. Die ausgewählte Konfiguration erlaubt es nicht, Protick in einer virtuellen Maschine auszuführen.
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowedTitle">
         Virtuelle Maschine erkannt
@@ -415,7 +415,7 @@
         Ja
     </Entry>
     <Entry key="Notification_AboutTooltip">
-        Informationen über SEB
+        Informationen über Protick
     </Entry>
     <Entry key="Notification_LogTooltip">
         Applikations-Protokoll
@@ -448,7 +448,7 @@
         Beende Applikationen
     </Entry>
     <Entry key="OperationStatus_FinalizeServer">
-        Finalisiere SEB-Server
+        Finalisiere Protick-Server
     </Entry>
     <Entry key="OperationStatus_FinalizeServiceSession">
         Beende Service-Sitzung
@@ -475,7 +475,7 @@
         Initialisiere Verbindung zur Runtime
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        Initialisiere SEB-Server
+        Initialisiere Protick-Server
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         Initialisiere Service-Sitzung
@@ -583,7 +583,7 @@
         Passwort erforderlich
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequired">
-        Bitte geben Sie das Quit-Passwort ein um SEB zu beenden:
+        Bitte geben Sie das Quit-Passwort ein um Protick zu beenden:
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequiredTitle">
         Quit-Passwort erforderlich
@@ -595,7 +595,7 @@
         Passwort erforderlich
     </Entry>
     <Entry key="RuntimeWindow_ApplicationRunning">
-        SEB wird ausgeführt.
+        Protick wird ausgeführt.
     </Entry>
     <Entry key="ServerFailureDialog_Abort">
         Abbrechen
@@ -604,13 +604,13 @@
         Fallback
     </Entry>
     <Entry key="ServerFailureDialog_Message">
-        Bei der Kommunikation mit dem SEB-Server ist ein Fehler aufgetreten.
+        Bei der Kommunikation mit dem Protick-Server ist ein Fehler aufgetreten.
     </Entry>
     <Entry key="ServerFailureDialog_Retry">
         Wiederholen
     </Entry>
     <Entry key="ServerFailureDialog_Title">
-        SEB-Server-Fehler
+        Protick-Server-Fehler
     </Entry>
     <Entry key="Shell_QuitButton">
         Sitzung beenden

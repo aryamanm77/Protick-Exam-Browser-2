@@ -139,10 +139,10 @@
         终止安全考试浏览器。 警告：将无法保存数据或执行任何进一步操作，将立即启动关机！
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        检测到禁止的显示配置。 要解锁 SEB，请选择可用选项之一并输入正确的解锁密码。
+        检测到禁止的显示配置。 要解锁 Protick，请选择可用选项之一并输入正确的解锁密码。
     </Entry>
     <Entry key="LockScreen_IntegrityMessage">
-        您使用的是非官方 SEB 版本！ 请确保使用官方的安全考试浏览器。 要解锁 SEB，请输入正确的解锁密码。
+        您使用的是非官方 Protick 版本！ 请确保使用官方的安全考试浏览器。 要解锁 Protick，请输入正确的解锁密码。
     </Entry>
     <Entry key="LockScreen_Title">
         防作弊考试专用浏览器已锁定
@@ -238,7 +238,7 @@
         内部或外部
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        当前 SEB 设置中不允许下载文件。 请将此情况报告给您的考试提供商。
+        当前 Protick 设置中不允许下载文件。 请将此情况报告给您的考试提供商。
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         不允许下载！
@@ -322,7 +322,7 @@
         检测到远程会话
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarning">
-        已经有一个 SEB 服务器会话正在运行。 不允许为另一个 SEB 服务器会话重新配置。
+        已经有一个 Protick 服务器会话正在运行。 不允许为另一个 Protick 服务器会话重新配置。
     </Entry>
     <Entry key="MessageBox_ServerReconfigurationWarningTitle">
         不允许重新配置
@@ -364,7 +364,7 @@
         配置错误
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        当前 SEB 设置中不允许上传文件。 请将此情况报告给您的考试提供商。
+        当前 Protick 设置中不允许上传文件。 请将此情况报告给您的考试提供商。
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         不允许上传！
@@ -433,7 +433,7 @@
         初始化运行时连接
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        初始化 SEB 服务器
+        初始化 Protick 服务器
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         初始化服务会话
