@@ -30,7 +30,7 @@ jobs:
       - name: Build Setup MSI (${{ matrix.platform }})
         run: >
           msbuild SafeExamBrowser.sln
-          /t:Setup
+          /t:SafeExamBrowser_Client;SafeExamBrowser_Runtime;SebWindowsConfig;SafeExamBrowser_ResetUtility;SafeExamBrowser_Service;Setup
           /p:Configuration=Release
           /p:Platform=${{ matrix.platform }}
           /p:langversion=latest
