@@ -195,6 +195,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="ConfigurationTool.ico" />
+    <EmbeddedResource Include="TabIcons\32x32\*.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>

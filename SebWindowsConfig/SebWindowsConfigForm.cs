@@ -74,12 +74,52 @@ namespace SebWindowsConfig
 		//
 		// ***********
 
+		private void LoadModernTabIcons()
+		{
+			var keys = new[]
+			{
+				"Icon_01_General.png",
+				"Icon_02_ConfigFile.png",
+				"Icon_03_Appearance.png",
+				"Icon_04_Browser.png",
+				"Icon_05_DownUploads.png",
+				"Icon_06_Exam.png",
+				"Icon_07_Applications.png",
+				"Icon_08_Network.png",
+				"Icon_09_Security.png",
+				"Icon_10_Registry.png",
+				"Icon_11_HookedKeys.png",
+				"Icon_07b_Resources.png"
+			};
+			var assembly = System.Reflection.Assembly.GetExecutingAssembly();
+			var resourceNames = assembly.GetManifestResourceNames();
+
+			imageListTabIcons.ColorDepth = ColorDepth.Depth32Bit;
+			imageListTabIcons.Images.Clear();
+
+			foreach (var key in keys)
+			{
+				var resourceName = resourceNames.FirstOrDefault(r => r.EndsWith("." + key, StringComparison.OrdinalIgnoreCase));
+				if (resourceName != null)
+				{
+					using (var stream = assembly.GetManifestResourceStream(resourceName))
+					{
+						if (stream != null)
+						{
+							imageListTabIcons.Images.Add(key, Image.FromStream(stream));
+						}
+					}
+				}
+			}
+		}
+
 		public SebWindowsConfigForm()
 		{
 			// Initialize URL filter
 			urlFilter = new SEBURLFilter();
 
 			InitializeComponent();
+			LoadModernTabIcons();
 
 			// This is necessary to instanciate the password dialog
 			//SEBConfigFileManager.InitSEBConfigFileManager();
