@@ -55,5 +55,20 @@ namespace SafeExamBrowser.Settings.Security
 		/// Determines whether SEB is allowed to run in a virtual machine.
 		/// </summary>
 		public VirtualMachinePolicy VirtualMachinePolicy { get; set; }
+
+		/// <summary>
+		/// Determines whether pressing a configured shortcut key multiple times allows quick exit without quit password.
+		/// </summary>
+		public bool AllowQuickExitShortcut { get; set; }
+
+		/// <summary>
+		/// The shortcut key or combination (e.g. "F12", "Ctrl+Shift+Q") used for quick exit.
+		/// </summary>
+		public string QuickExitShortcutKey { get; set; }
+
+		/// <summary>
+		/// The number of consecutive presses required to trigger quick exit.
+		/// </summary>
+		public int QuickExitShortcutPressCount { get; set; }
 	}
 }

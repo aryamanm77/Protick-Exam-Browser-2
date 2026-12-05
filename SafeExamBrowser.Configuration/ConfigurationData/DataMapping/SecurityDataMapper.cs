@@ -30,6 +30,24 @@ namespace SafeExamBrowser.Configuration.ConfigurationData.DataMapping
 				case Keys.Security.AllowVirtualMachine:
 					MapVirtualMachinePolicy(settings, value);
 					break;
+				case Keys.Security.AllowQuickExitShortcut:
+					if (value is bool allowQuickExit)
+					{
+						settings.Security.AllowQuickExitShortcut = allowQuickExit;
+					}
+					break;
+				case Keys.Security.QuickExitShortcutKey:
+					if (value is string shortcutKey && !string.IsNullOrWhiteSpace(shortcutKey))
+					{
+						settings.Security.QuickExitShortcutKey = shortcutKey.Trim();
+					}
+					break;
+				case Keys.Security.QuickExitShortcutPressCount:
+					if (value is int pressCount && pressCount >= 1)
+					{
+						settings.Security.QuickExitShortcutPressCount = pressCount;
+					}
+					break;
 				case Keys.Security.QuitPasswordHash:
 					MapQuitPasswordHash(settings, value);
 					break;

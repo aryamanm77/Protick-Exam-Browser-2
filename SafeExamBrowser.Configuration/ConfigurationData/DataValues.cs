@@ -252,9 +252,12 @@ namespace SafeExamBrowser.Configuration.ConfigurationData
 			settings.Proctoring.Zoom.VideoMuted = false;
 
 			settings.Security.AllowApplicationLogAccess = false;
+			settings.Security.AllowQuickExitShortcut = false;
 			settings.Security.AllowTermination = true;
 			settings.Security.AllowReconfiguration = false;
 			settings.Security.KioskMode = KioskMode.CreateNewDesktop;
+			settings.Security.QuickExitShortcutKey = "F12";
+			settings.Security.QuickExitShortcutPressCount = 5;
 			settings.Security.VirtualMachinePolicy = VirtualMachinePolicy.Deny;
 
 			settings.Server.PingInterval = 1000;

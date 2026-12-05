@@ -83,6 +83,9 @@ namespace SebWindowsConfig
 		public const String KeyAllowQuit = "allowQuit";
 		public const String KeyIgnoreExitKeys = "ignoreExitKeys";
 		public const String KeyHashedQuitPassword = "hashedQuitPassword";
+		public const String KeyAllowQuickExitShortcut = "allowQuickExitShortcut";
+		public const String KeyQuickExitShortcutKey = "quickExitShortcutKey";
+		public const String KeyQuickExitShortcutPressCount = "quickExitShortcutPressCount";
 		public const String KeyExitKey1 = "exitKey1";
 		public const String KeyExitKey2 = "exitKey2";
 		public const String KeyExitKey3 = "exitKey3";
@@ -600,6 +603,9 @@ namespace SebWindowsConfig
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyAllowQuit, true);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyIgnoreExitKeys, true);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyHashedQuitPassword, "");
+			SEBSettings.settingsDefault.Add(SEBSettings.KeyAllowQuickExitShortcut, false);
+			SEBSettings.settingsDefault.Add(SEBSettings.KeyQuickExitShortcutKey, "F12");
+			SEBSettings.settingsDefault.Add(SEBSettings.KeyQuickExitShortcutPressCount, 5);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyExitKey1, 2);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyExitKey2, 10);
 			SEBSettings.settingsDefault.Add(SEBSettings.KeyExitKey3, 5);

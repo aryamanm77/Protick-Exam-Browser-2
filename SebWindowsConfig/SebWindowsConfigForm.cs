@@ -74,6 +74,82 @@ namespace SebWindowsConfig
 		//
 		// ***********
 
+		private CheckBox checkBoxAllowQuickExitShortcut;
+		private ComboBox comboBoxQuickExitKey;
+		private NumericUpDown numericQuickExitPressCount;
+
+		private void InitializeQuickExitControls()
+		{
+			var groupBoxQuickExit = new GroupBox
+			{
+				Text = "Quick Exit Shortcut (Optional Bypass for Quit Password)",
+				Location = new Point(16, 330),
+				Size = new Size(440, 110)
+			};
+
+			checkBoxAllowQuickExitShortcut = new CheckBox
+			{
+				Text = "Enable quick exit shortcut (press key N times within 4s)",
+				Location = new Point(14, 24),
+				AutoSize = true
+			};
+			checkBoxAllowQuickExitShortcut.CheckedChanged += (s, e) =>
+			{
+				SEBSettings.settingsCurrent[SEBSettings.KeyAllowQuickExitShortcut] = checkBoxAllowQuickExitShortcut.Checked;
+			};
+
+			var labelKey = new Label
+			{
+				Text = "Shortcut Key:",
+				Location = new Point(14, 56),
+				AutoSize = true
+			};
+
+			comboBoxQuickExitKey = new ComboBox
+			{
+				Location = new Point(105, 53),
+				Size = new Size(140, 21),
+				DropDownStyle = ComboBoxStyle.DropDown
+			};
+			comboBoxQuickExitKey.Items.AddRange(new object[]
+			{
+				"F12", "F11", "F10", "F9", "F8", "Escape",
+				"Ctrl+Shift+Q", "Ctrl+Alt+Q", "Ctrl+Shift+X", "Ctrl+Alt+X"
+			});
+			comboBoxQuickExitKey.TextChanged += (s, e) =>
+			{
+				SEBSettings.settingsCurrent[SEBSettings.KeyQuickExitShortcutKey] = comboBoxQuickExitKey.Text.Trim();
+			};
+
+			var labelCount = new Label
+			{
+				Text = "Press Times:",
+				Location = new Point(265, 56),
+				AutoSize = true
+			};
+
+			numericQuickExitPressCount = new NumericUpDown
+			{
+				Location = new Point(350, 53),
+				Size = new Size(65, 21),
+				Minimum = 2,
+				Maximum = 20,
+				Value = 5
+			};
+			numericQuickExitPressCount.ValueChanged += (s, e) =>
+			{
+				SEBSettings.settingsCurrent[SEBSettings.KeyQuickExitShortcutPressCount] = (int) numericQuickExitPressCount.Value;
+			};
+
+			groupBoxQuickExit.Controls.Add(checkBoxAllowQuickExitShortcut);
+			groupBoxQuickExit.Controls.Add(labelKey);
+			groupBoxQuickExit.Controls.Add(comboBoxQuickExitKey);
+			groupBoxQuickExit.Controls.Add(labelCount);
+			groupBoxQuickExit.Controls.Add(numericQuickExitPressCount);
+
+			tabPageGeneral.Controls.Add(groupBoxQuickExit);
+		}
+
 		private void LoadModernTabIcons()
 		{
 			var keys = new[]
@@ -120,6 +196,7 @@ namespace SebWindowsConfig
 
 			InitializeComponent();
 			LoadModernTabIcons();
+			InitializeQuickExitControls();
 
 			// This is necessary to instanciate the password dialog
 			//SEBConfigFileManager.InitSEBConfigFileManager();
@@ -360,6 +437,17 @@ namespace SebWindowsConfig
 
 			checkBoxAllowQuit.Checked = (Boolean) SEBSettings.settingsCurrent[SEBSettings.KeyAllowQuit];
 			checkBoxIgnoreExitKeys.Checked = (Boolean) SEBSettings.settingsCurrent[SEBSettings.KeyIgnoreExitKeys];
+
+			if (checkBoxAllowQuickExitShortcut != null)
+			{
+				var allowQuickExit = SEBSettings.settingsCurrent.TryGetValue(SEBSettings.KeyAllowQuickExitShortcut, out var qEnabled) && qEnabled is bool b && b;
+				var quickExitKey = SEBSettings.settingsCurrent.TryGetValue(SEBSettings.KeyQuickExitShortcutKey, out var qKey) && qKey is string s && !string.IsNullOrWhiteSpace(s) ? s : "F12";
+				var quickExitCount = SEBSettings.settingsCurrent.TryGetValue(SEBSettings.KeyQuickExitShortcutPressCount, out var qCount) && qCount is int c ? c : 5;
+
+				checkBoxAllowQuickExitShortcut.Checked = allowQuickExit;
+				comboBoxQuickExitKey.Text = quickExitKey;
+				numericQuickExitPressCount.Value = Math.Max(2, Math.Min(20, quickExitCount));
+			}
 
 			// If a quit password is saved in the settings (as a hash), 
 			// then we fill a placeholder string into the quit password text fields

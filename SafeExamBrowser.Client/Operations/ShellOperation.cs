@@ -114,8 +114,13 @@ namespace SafeExamBrowser.Client.Operations
 					taskViewActivator.Start();
 				}
 
-				if (Context.Settings.Security.AllowTermination && activator is ITerminationActivator terminationActivator)
+				if ((Context.Settings.Security.AllowTermination || Context.Settings.Security.AllowQuickExitShortcut) && activator is ITerminationActivator terminationActivator)
 				{
+					terminationActivator.ConfigureQuickExit(
+						Context.Settings.Security.AllowTermination,
+						Context.Settings.Security.AllowQuickExitShortcut,
+						Context.Settings.Security.QuickExitShortcutKey,
+						Context.Settings.Security.QuickExitShortcutPressCount);
 					terminationActivator.Start();
 				}
 

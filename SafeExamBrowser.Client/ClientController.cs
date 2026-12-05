@@ -211,6 +211,7 @@ namespace SafeExamBrowser.Client
 			foreach (var activator in context.Activators.OfType<ITerminationActivator>())
 			{
 				activator.Activated += TerminationActivator_Activated;
+				activator.QuickExitActivated += QuickExitActivator_Activated;
 			}
 
 			if (Server != null)
@@ -266,6 +267,7 @@ namespace SafeExamBrowser.Client
 			foreach (var activator in context.Activators.OfType<ITerminationActivator>())
 			{
 				activator.Activated -= TerminationActivator_Activated;
+				activator.QuickExitActivated -= QuickExitActivator_Activated;
 			}
 		}
 
@@ -696,6 +698,12 @@ namespace SafeExamBrowser.Client
 			PauseActivators();
 			TryInitiateShutdown();
 			ResumeActivators();
+		}
+
+		private void QuickExitActivator_Activated()
+		{
+			logger.Info("Initiating quick exit shutdown via configured shortcut...");
+			TryRequestShutdown();
 		}
 
 		private void AskForAutomaticApplicationTermination(ApplicationTerminationEventArgs args)

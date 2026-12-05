@@ -285,6 +285,9 @@ namespace SafeExamBrowser.Configuration.ConfigurationData
 			internal const string KioskModeDisableExplorerShell = "killExplorerShell";
 			internal const string QuitPasswordHash = "hashedQuitPassword";
 			internal const string ReconfigurationUrl = "examSessionReconfigureConfigURL";
+			internal const string AllowQuickExitShortcut = "allowQuickExitShortcut";
+			internal const string QuickExitShortcutKey = "quickExitShortcutKey";
+			internal const string QuickExitShortcutPressCount = "quickExitShortcutPressCount";
 		}
 
 		internal static class Server

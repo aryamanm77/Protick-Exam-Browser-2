@@ -19,5 +19,15 @@ namespace SafeExamBrowser.UserInterface.Contracts.Shell
 		/// Fired when a termination request has been detected.
 		/// </summary>
 		event ActivatorEventHandler Activated;
+
+		/// <summary>
+		/// Fired when the configured multi-press quick exit shortcut has been detected.
+		/// </summary>
+		event ActivatorEventHandler QuickExitActivated;
+
+		/// <summary>
+		/// Configures standard termination and optional multi-press quick exit shortcut.
+		/// </summary>
+		void ConfigureQuickExit(bool allowStandardTermination, bool enabled, string shortcutKey, int pressCount);
 	}
 }
