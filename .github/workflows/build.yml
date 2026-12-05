@@ -1,0 +1,49 @@
+name: Build Protick Exam Browser
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-msi:
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [x64, x86]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup NuGet
+        uses: nuget/setup-nuget@v2
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore SafeExamBrowser.sln
+
+      - name: Build Setup MSI (${{ matrix.platform }})
+        run: >
+          msbuild SafeExamBrowser.sln
+          /t:Setup
+          /p:Configuration=Release
+          /p:Platform=${{ matrix.platform }}
+          /p:langversion=latest
+          /verbosity:minimal
+
+      - name: Prepare artifact
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          Copy-Item "Setup\bin\${{ matrix.platform }}\Release\Setup.msi" "dist\ProtickExamBrowser-3.4.1-${{ matrix.platform }}.msi"
+
+      - name: Upload MSI installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: ProtickExamBrowser-3.4.1-${{ matrix.platform }}-MSI
+          path: dist/ProtickExamBrowser-3.4.1-${{ matrix.platform }}.msi
